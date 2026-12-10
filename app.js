@@ -226,8 +226,8 @@
       `Name: ${d.name}`, `Company: ${d.company}`, `Email: ${d.email}`, `Phone: ${d.phone}`,
       `Show or event: ${d.event}`, `Dates: ${d.dates}`, `Interested in: ${d.package}`, '', d.message
     ].join('\n');
-    window.location.href = `mailto:ryan@tradereel.co?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    status.textContent = 'Thanks. Your email app should open with the details filled in. Prefer to call? +1 706 372 3293.';
+    window.location.href = `mailto:jillmwkelly@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    status.textContent = 'Thanks. Your email app should open with the details filled in. Prefer to call? Reach Jill at 678-480-1492.';
     status.classList.add('is-ok');
   });
 })();
