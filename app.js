@@ -227,7 +227,7 @@
       `Show or event: ${d.event}`, `Dates: ${d.dates}`, `Interested in: ${d.package}`, '', d.message
     ].join('\n');
     window.location.href = `mailto:jillmwkelly@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    status.textContent = 'Thanks. Your email app should open with the details filled in. Prefer to call? Reach Jill at 678-480-1492.';
+    status.textContent = 'Thanks. Your email app should open with the details filled in.';
     status.classList.add('is-ok');
   });
 })();
